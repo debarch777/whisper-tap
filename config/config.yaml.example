@@ -1,0 +1,16 @@
+# Whisper Tap configuration
+hotkey: "<ctrl>+<alt>+<space>"
+model_size: "tiny"   # tiny, base, small
+language: "auto"      # auto or language code like en, hi
+translate: false       # translate to English
+beam_size: 5
+vad_filter: true
+compute_type: "int8"
+# output behavior: "auto_paste", "clipboard_only", "none"
+output_mode: "auto_paste"
+# audio
+sample_rate: 16000
+channels: 1
+# UI
+overlay_width: 520
+overlay_height: 200

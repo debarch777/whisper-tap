@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Whisper Tap
+Comment=Global hotkey speech-to-text (autostart)
+Exec=whisper-tap
+Icon=audio-input-microphone
+Terminal=false
+X-KDE-StartupNotify=false

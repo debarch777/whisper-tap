@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Whisper Tap
+Comment=Global hotkey speech-to-text
+Exec=whisper-tap
+Icon=audio-input-microphone
+Terminal=false
+Categories=Utility;Audio;Qt;
+X-KDE-StartupNotify=false
+X-KDE-RunOnDiscreteGpu=false

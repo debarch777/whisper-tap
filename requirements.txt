@@ -1,0 +1,8 @@
+faster-whisper
+sounddevice
+numpy
+scipy
+PyQt6
+pynput
+PyYAML
+pyperclip
